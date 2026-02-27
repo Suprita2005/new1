@@ -1,0 +1,133 @@
+/* ===== PAGE BACKGROUND ===== */
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+/* ===== FORM CONTAINER ===== */
+.contact-form {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: floatIn 0.8s ease forwards;
+  transform: translateY(30px);
+  opacity: 0;
+}
+
+/* ===== FLOAT ANIMATION ===== */
+@keyframes floatIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== TITLE ===== */
+.contact-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.contact-input,
+.contact-textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Glass input effect */
+.contact-input,
+.contact-textarea {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Focus animation */
+.contact-input:focus,
+.contact-textarea:focus {
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+  transform: scale(1.02);
+}
+
+/* ===== TEXTAREA ===== */
+.contact-textarea {
+  height: 110px;
+  resize: none;
+}
+
+/* ===== BUTTON ===== */
+.contact-button {
+  padding: 14px;
+  background: linear-gradient(135deg, #ffffff, #e0e7ff);
+  color: #4c51bf;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button hover animation */
+.contact-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Disabled button */
+.contact-button:disabled {
+  background: #cbd5e0;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+.contact-success {
+  background: rgba(72, 187, 120, 0.2);
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ===== ERROR MESSAGE ===== */
+.contact-error {
+  background: rgba(245, 101, 101, 0.2);
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ===== FADE ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
